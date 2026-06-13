@@ -1,0 +1,82 @@
+/* Selects all elements, resets margin and padding to 0, and sets box-sizing to border-box to include padding and border in the element's total width and height */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styles the body element using flexbox to center its content both vertically and horizontally, sets font family, background color, and padding */
+body {
+  display: flex; /* Use flexbox for layout */
+  flex-direction: column; /* Stack children vertically */
+  align-items: center; /* Center children horizontally */
+  justify-content: center; /* Center children vertically */
+  min-height: 100vh; /* Make the body at least the height of the viewport */
+  font-family: Arial, sans-serif; /* Set the font family */
+  background-color: #f4f4f9; /* Set a light gray background color */
+  text-align: center; /* Center text within the body */
+  padding: 20px; /* Add some padding around the body content */
+}
+
+/* Styles the h1 element with a bottom margin and dark gray text color */
+h1 {
+  margin-bottom: 30px; /* Add space below the heading */
+  color: #333; /* Set a dark gray text color */
+}
+
+/* Styles the container for the choice buttons using flexbox to wrap them and center them with a gap between them */
+.choices-container {
+  display: flex; /* Use flexbox for layout */
+  flex-wrap: wrap; /* Allow items to wrap to the next line if they don't fit */
+  gap: 20px; /* Add a 20px gap between items */
+  justify-content: center; /* Center items horizontally */
+  margin-bottom: 30px; /* Add space below the container */
+}
+
+/* Styles the individual choice buttons as circles with a border, white background, and a hover transition */
+.choice-button {
+  width: 100px; /* Set a fixed width */
+  height: 100px; /* Set a fixed height */
+  border-radius: 50%; /* Make the button a circle */
+  border: 3px solid #333; /* Add a dark gray border */
+  background-color: white; /* Set a white background color */
+  cursor: pointer; /* Change the cursor to a pointer on hover */
+  transition: transform 0.2s, background-color 0.2s; /* Add smooth transitions for transform and background-color */
+}
+
+/* Adds a scale effect and changes the background color when a choice button is hovered over */
+.choice-button:hover {
+  transform: scale(1.1); /* Slightly enlarge the button */
+  background-color: #e0e0e0; /* Change the background to light gray */
+}
+
+/* Styles the images inside the choice buttons to fit within the button while maintaining their aspect ratio */
+.choice-image {
+  width: 50%; /* Set the image width to 50% of the button's width */
+  height: 50%; /* Set the image height to 50% of the button's height */
+  object-fit: contain; /* Ensure the image scales to fit within its container without distortion */
+}
+
+/* Styles the h3 elements with a vertical margin and a medium gray text color */
+h3 {
+  margin: 10px 0; /* Add 10px margin top and bottom */
+  color: #555; /* Set a medium gray text color */
+}
+
+/* Styles the reset button with padding, font size, background color, border radius, and a hover transition */
+.reset-button {
+  margin-top: 20px; /* Add space above the button */
+  padding: 10px 20px; /* Add 10px padding vertically and 20px horizontally */
+  font-size: 16px; /* Set the font size */
+  cursor: pointer; /* Change the cursor to a pointer on hover */
+  border: none; /* Remove the default border */
+  border-radius: 5px; /* Add slightly rounded corners */
+  background-color: #ff4757; /* Set a red background color */
+  color: white; /* Set white text color */
+  transition: background-color 0.2s; /* Add a smooth transition for background-color */
+}
+
+/* Changes the background color of the reset button when hovered over */
+.reset-button:hover {
+  background-color: #ff6b81; /* Change the background to a lighter red */
+}
